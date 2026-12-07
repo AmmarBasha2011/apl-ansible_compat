@@ -1,0 +1,20 @@
+{
+  "name": "ansible_compat",
+  "package": "ansible-compat",
+  "version": "1.0.0",
+  "title": "مكتبة ansible_compat — مكتبة ansible_compat للغة APL للغة APL",
+  "description": "مكتبة ansible_compat للغة APL. كلمات عربية للغة APL تلف حزمة ansible_compat.",
+  "entry": "ansible_compat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansible-compat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansible_compat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansible_compat"
+}
